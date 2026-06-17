@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curriculum vitae of Alireza Alvandi, Mathematics and Electrical Engineering undergraduate at the University of Maryland.">
+  <title>Alireza Alvandi — CV</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    /* CV-specific layout on top of the shared site styles */
+    .cv-main { padding: 2.5rem 0 3rem; }
+    .cv-head { margin-bottom: 2rem; }
+    .cv-head h1 { font-size: clamp(2rem, 6vw, 3rem); margin-bottom: 0.4rem; }
+    .cv-contact {
+      margin: 0; padding: 0; list-style: none;
+      display: flex; flex-wrap: wrap; gap: 0.3rem 1.25rem;
+      font-family: var(--font-ui); font-size: 0.95rem; color: var(--muted);
+    }
+    .cv-section { margin-top: 2rem; }
+    .cv-section > h2 {
+      font-size: 1.15rem; padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--accent); margin-bottom: 1rem;
+    }
+    .cv-item { margin-bottom: 1.1rem; }
+    .cv-item:last-child { margin-bottom: 0; }
+    .cv-item-head {
+      display: flex; justify-content: space-between; gap: 1rem;
+      align-items: baseline; flex-wrap: wrap;
+    }
+    .cv-item-head h3 { margin: 0; font-size: 1.05rem; }
+    .cv-when { font-family: var(--font-ui); font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
+    .cv-role { font-family: var(--font-ui); font-size: 0.9rem; color: var(--accent-dark); margin: 0.15rem 0 0.4rem; }
+    .cv-item ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
+    .cv-item li { margin-bottom: 0.25rem; }
+    .cv-inline { margin: 0; }
+    .back-link { font-family: var(--font-ui); font-size: 0.9rem; }
+    @media print {
+      .site-header, .site-footer, .back-link { display: none; }
+      body { font-size: 12pt; }
+      .cv-main { padding: 0; }
+      a { color: var(--text); text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="site-kicker">Alireza Alvandi</p>
+        <p class="site-subtitle">Curriculum Vitae</p>
+      </div>
+      <nav aria-label="Back to site">
+        <ul class="nav-list"><li><a href="../index.html">&larr; Back to site</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container cv-main">
+    <div class="cv-head">
+      <h1>Alireza Alvandi</h1>
+      <ul class="cv-contact">
+        <li><a href="mailto:aalvandi@terpmail.umd.edu">aalvandi@terpmail.umd.edu</a></li>
+        <li><a href="https://github.com/al1reeza">github.com/al1reeza</a></li>
+        <li><a href="https://linkedin.com/in/alireza-alvandi83">linkedin.com/in/alireza-alvandi83</a></li>
+      </ul>
+    </div>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="cv-item">
+        <div class="cv-item-head">
+          <h3>University of Maryland, College Park</h3>
+          <span class="cv-when">Expected 2029</span>
+        </div>
+        <p class="cv-role">B.S. in Mathematics and B.S. in Electrical Engineering</p>
+        <p class="cv-inline">GPA ~3.88 &middot; Dean's List every semester.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Research Direction</h2>
+      <div class="cv-item">
+        <p class="cv-inline">
+          Pure mathematics, with interests in analysis, partial differential
+          equations, and dynamical systems, supported by numerical and
+          computational methods.
+        </p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Research Experience</h2>
+      <div class="cv-item">
+        <div class="cv-item-head">
+          <h3>Undergraduate Research Assistant — Quantum Materials</h3>
+          <span class="cv-when">Feb 2026 – Present</span>
+        </div>
+        <p class="cv-role">University of Maryland, College Park</p>
+        <ul>
+          <li>Reconstructed 3D Bloch wavefunctions for the magnetic semiconductor CrSBr from Quantum ESPRESSO output using Python.</li>
+          <li>Computed interband momentum matrix elements across a 192&times;192 k-point mesh using central-difference gradients and integration.</li>
+          <li>Modeled optical transition intensities by projecting momentum matrix elements onto 360 polarization directions.</li>
+          <li>Visualized wavefunction densities and gradient magnitudes at high-symmetry k-points using NumPy and Matplotlib.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Relevant Coursework</h2>
+      <div class="cv-item">
+        <p class="cv-inline">
+          Calculus I–III &middot; Differential Equations &middot; Linear Algebra &middot;
+          Abstract Linear Algebra &middot; Partial Differential Equations &middot;
+          Transform Methods &middot; Real Analysis
+        </p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Selected Projects</h2>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>Unix Shell</h3><span class="cv-when">C</span></div>
+        <p class="cv-inline">Command execution with pipes, I/O redirection, subshells, and conditional operators using fork, exec, wait, and dup2.</p>
+      </div>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>Log Manager</h3><span class="cv-when">C / C++</span></div>
+        <p class="cv-inline">Dynamic-array and linked-list log library with resizing, multiple sorting algorithms, and filtering.</p>
+      </div>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>Hash Organizer</h3><span class="cv-when">Java</span></div>
+        <p class="cv-inline">Hash map and hash set with separate chaining, open addressing, and prime-based dynamic resizing.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Technical Skills</h2>
+      <div class="cv-item">
+        <p class="cv-inline">Python (NumPy, Matplotlib, Pandas) &middot; MATLAB &middot; C/C++ &middot; Java &middot; LaTeX &middot; Git</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Honors</h2>
+      <div class="cv-item">
+        <p class="cv-inline">Dean's List — Fall 2024, Spring 2025, Fall 2025.</p>
+      </div>
+    </section>
+
+    <p class="back-link" style="margin-top:2.5rem;">
+      <a href="../index.html">&larr; Back to site</a>
+      &nbsp;·&nbsp; Tip: print this page (Cmd/Ctrl+P) and choose “Save as PDF” for a downloadable copy.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>&copy; 2026 Alireza Alvandi.</p></div>
+  </footer>
+</body>
+</html>
