@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alireza Alvandi Resume</title>
+  <style>
+    :root {
+      --text: #161616;
+      --muted: #4f5661;
+      --rule: #9aa4b2;
+      --accent: #6f2a2a;
+    }
+
+    @page {
+      margin: 0.58in;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+      font-size: 10.8pt;
+      line-height: 1.32;
+      background: #ffffff;
+    }
+
+    main {
+      max-width: 7.4in;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 0.22in;
+      border-bottom: 1.4px solid var(--rule);
+      margin-bottom: 0.18in;
+    }
+
+    h1 {
+      margin: 0 0 0.04in;
+      font-size: 23pt;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+
+    .contact {
+      margin: 0;
+      color: var(--muted);
+      font-size: 9.6pt;
+    }
+
+    .contact a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    section {
+      margin: 0.16in 0 0;
+    }
+
+    h2 {
+      margin: 0 0 0.06in;
+      padding-bottom: 0.025in;
+      border-bottom: 1px solid var(--rule);
+      color: var(--accent);
+      font-size: 10.5pt;
+      font-weight: 700;
+      letter-spacing: 0.045em;
+      text-transform: uppercase;
+    }
+
+    .entry {
+      margin-bottom: 0.105in;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.25in;
+      margin-bottom: 0.02in;
+      font-weight: 700;
+    }
+
+    .entry-title {
+      flex: 1;
+    }
+
+    .entry-meta {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-weight: 600;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    p {
+      margin: 0 0 0.045in;
+    }
+
+    ul {
+      margin: 0.035in 0 0;
+      padding-left: 0.18in;
+    }
+
+    li {
+      margin: 0.022in 0;
+    }
+
+    .summary {
+      color: var(--text);
+    }
+
+    .compact-list {
+      margin-top: 0;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.08in 0.22in;
+    }
+
+    .skills p {
+      margin: 0;
+    }
+
+    @media screen {
+      body {
+        padding: 0.6in 0.3in;
+        background: #f5f6f8;
+      }
+
+      main {
+        padding: 0.58in;
+        background: #ffffff;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      }
+    }
+
+    @media print {
+      body {
+        font-size: 10.5pt;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Alireza Alvandi</h1>
+      <p class="contact">
+        College Park, MD &nbsp;|&nbsp;
+        <a href="mailto:aalvandi@terpmail.umd.edu">aalvandi@terpmail.umd.edu</a> &nbsp;|&nbsp;
+        <a href="https://github.com/al1reeza">github.com/al1reeza</a> &nbsp;|&nbsp;
+        <a href="https://linkedin.com/in/alireza-alvandi83">linkedin.com/in/alireza-alvandi83</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="profile-title">
+      <h2 id="profile-title">Profile</h2>
+      <p class="summary">
+        Mathematics and Electrical Engineering undergraduate at the University of Maryland,
+        College Park, pursuing graduate study and research in pure mathematics. Interests
+        include analysis, partial differential equations, dynamical systems, asymptotic
+        behavior, and qualitative theory, with computation used to test examples and
+        strengthen mathematical intuition.
+      </p>
+    </section>
+
+    <section aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">University of Maryland, College Park</div>
+          <div class="entry-meta">Expected 2029</div>
+        </div>
+        <p>B.S. Mathematics and B.S. Electrical Engineering</p>
+        <p>GPA: ~3.88; Dean's List every semester</p>
+        <p>
+          <strong>Relevant coursework:</strong> Calculus I-III, Differential Equations,
+          Linear Algebra, Abstract Linear Algebra, Partial Differential Equations,
+          Transform Methods, Real Analysis.
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="research-title">
+      <h2 id="research-title">Research &amp; Publication</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Computational Physics / Quantum Materials Paper</div>
+          <div class="entry-meta">Forthcoming, 2026</div>
+        </div>
+        <p><strong>Title, author list, journal, and DOI/link forthcoming.</strong></p>
+        <ul>
+          <li>Reconstructed 3D Bloch wavefunctions for the magnetic semiconductor CrSBr from Quantum ESPRESSO output.</li>
+          <li>Computed interband momentum matrix elements over a 192 x 192 k-point mesh.</li>
+          <li>Modeled optical transition intensities across 360 polarization directions using Python, NumPy, and Matplotlib.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Unix Shell</div>
+          <div class="entry-meta">C</div>
+        </div>
+        <ul class="compact-list">
+          <li>Implemented command execution with pipes, I/O redirection, subshells, and conditional operators.</li>
+          <li>Used fork, exec, wait, and dup2 to manage process creation and file descriptor control.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Log Manager</div>
+          <div class="entry-meta">C/C++</div>
+        </div>
+        <ul class="compact-list">
+          <li>Built a dynamic-array and linked-list log library with resizing, sorting, and filtering.</li>
+          <li>Focused on memory management, data-structure invariants, and clear modular interfaces.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Hash Organizer</div>
+          <div class="entry-meta">Java</div>
+        </div>
+        <ul class="compact-list">
+          <li>Implemented hash map and hash set structures using separate chaining and open addressing.</li>
+          <li>Used prime-based dynamic resizing to maintain performance under growing load.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">University of Maryland</div>
+          <div class="entry-meta">Aug. 2025-May 2026</div>
+        </div>
+        <p>College Park, MD</p>
+        <ul>
+          <li>Enforced regulations and player safety through rapid, objective decision-making in high-speed competitive environments.</li>
+          <li>Resolved conflicts between players, coaches, and spectators using professional communication and de-escalation tactics.</li>
+          <li>Managed match operations, including field safety inspections, game timing, and official reporting of results and penalties.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skills">
+        <p><strong>Programming:</strong> Python, MATLAB, C/C++, Java</p>
+        <p><strong>Tools:</strong> LaTeX, Git/GitHub, Excel</p>
+        <p><strong>Scientific computing:</strong> NumPy, Matplotlib</p>
+        <p><strong>Interests:</strong> Analysis, PDE, dynamical systems</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
