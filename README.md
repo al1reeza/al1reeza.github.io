@@ -18,12 +18,12 @@ academic-website/
 
 ## Editing Content
 
-- Edit your name, bio, contact links, CV summary, publications, and projects in `index.html`.
-- The publication block is clearly marked:
-  `<!-- EDIT PUBLICATIONS START -->` through `<!-- EDIT PUBLICATIONS END -->`.
+- Edit your name, bio, contact links, CV summary, research items, and projects in `index.html`.
+- The research block is clearly marked:
+  `<!-- EDIT RESEARCH START -->` through `<!-- EDIT RESEARCH END -->`.
 - The project block is clearly marked:
   `<!-- EDIT PROJECTS START -->` through `<!-- EDIT PROJECTS END -->`.
-- To add another publication or project, copy one existing `<article class="entry ...">` block and change the text.
+- To add another research item or project, copy one existing `<article class="entry ...">` block and change the text.
 
 ## Updating The CV
 
